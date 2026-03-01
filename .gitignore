@@ -1,0 +1,41 @@
+# ── Python ───────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ─────────────────
+venv/
+env/
+.venv/
+.env
+
+# ── Jupyter ──────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Large data / model files ─────────────
+# energy_model.pkl is 87 MB — exceeds GitHub's 100 MB limit
+energy_model.pkl
+features.pkl
+results.csv
+
+# ── OS artefacts ─────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ──────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Streamlit cache ──────────────────────
+.streamlit/secrets.toml
